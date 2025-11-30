@@ -157,13 +157,17 @@ npx hardhat test test/staking.test.ts
 
 ## Contract Addresses (Sepolia)
 
-After deployment, your contracts will be deployed to:
+All contracts are deployed and live on Sepolia testnet:
 
-- **StakingToken**: Check deployment output
-- **RewardToken**: Check deployment output
-- **Staking**: Check deployment output
+| Contract | Address | Etherscan Link |
+|----------|---------|----------------|
+| **StakingToken** | `0x3530d812722a4aF32Ee16ACcf2037E631f8Edf8E` | [View on Etherscan](https://sepolia.etherscan.io/address/0x3530d812722a4aF32Ee16ACcf2037E631f8Edf8E) |
+| **RewardToken** | `0x333510A341472338a2ecca8e1B1a00D20C6Ecb22` | [View on Etherscan](https://sepolia.etherscan.io/address/0x333510A341472338a2ecca8e1B1a00D20C6Ecb22) |
+| **Staking** | `0x4e628a73911Ee3854D759B34668CD3Bb87a9fCa1` | [View on Etherscan](https://sepolia.etherscan.io/address/0x4e628a73911Ee3854D759B34668CD3Bb87a9fCa1) |
 
-View them on Etherscan: https://sepolia.etherscan.io
+**Deployer Address**: `0xF39cE20c6A905157cF532890ed87b86f422774b7`
+
+View all contracts on Etherscan: https://sepolia.etherscan.io
 
 ## Reward Calculation
 

@@ -51,14 +51,20 @@ See [DOCUMENTATION.md](./DOCUMENTATION.md) for detailed information about:
 ### StakingToken (STK)
 ERC20 token used for staking. Includes mint function for testing.
 
+**Sepolia Address**: [0x3530d812722a4aF32Ee16ACcf2037E631f8Edf8E](https://sepolia.etherscan.io/address/0x3530d812722a4aF32Ee16ACcf2037E631f8Edf8E)
+
 ### RewardToken (RWD)
 ERC20 token distributed as rewards. Only staking contract can mint.
+
+**Sepolia Address**: [0x333510A341472338a2ecca8e1B1a00D20C6Ecb22](https://sepolia.etherscan.io/address/0x333510A341472338a2ecca8e1B1a00D20C6Ecb22)
 
 ### Staking Contract
 Main contract that:
 - Manages user stakes
 - Calculates time-based rewards
 - Distributes RWD tokens
+
+**Sepolia Address**: [0x4e628a73911Ee3854D759B34668CD3Bb87a9fCa1](https://sepolia.etherscan.io/address/0x4e628a73911Ee3854D759B34668CD3Bb87a9fCa1)
 
 **Reward Formula**: `reward = amountStaked × rewardRate × timeElapsed`
 
@@ -78,6 +84,18 @@ The project is configured for **Sepolia testnet**:
 - Alchemy RPC endpoint
 - Etherscan verification
 - All keys configured in `hardhat.config.ts`
+
+## Deployed Contracts (Sepolia)
+
+All contracts are deployed and verified on Sepolia testnet:
+
+| Contract | Address | Etherscan |
+|----------|---------|-----------|
+| **StakingToken** | `0x3530d812722a4aF32Ee16ACcf2037E631f8Edf8E` | [View](https://sepolia.etherscan.io/address/0x3530d812722a4aF32Ee16ACcf2037E631f8Edf8E) |
+| **RewardToken** | `0x333510A341472338a2ecca8e1B1a00D20C6Ecb22` | [View](https://sepolia.etherscan.io/address/0x333510A341472338a2ecca8e1B1a00D20C6Ecb22) |
+| **Staking** | `0x4e628a73911Ee3854D759B34668CD3Bb87a9fCa1` | [View](https://sepolia.etherscan.io/address/0x4e628a73911Ee3854D759B34668CD3Bb87a9fCa1) |
+
+**Deployer Address**: `0xF39cE20c6A905157cF532890ed87b86f422774b7`
 
 ## Testing
 
